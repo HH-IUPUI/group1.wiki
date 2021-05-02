@@ -14,3 +14,7 @@ Some stretch functionality we were unable to reach, but had plans for:
 * Integrated feedback: another server-side requirement complicated somewhat by the EU's rules on retaining user information (privacy concerns). This portion of the site could have been a semester-long project in itself, so we opted for a design-centric...design and had a case study for receiving user input by email.
 
 A note on validators: as of this post our website passes CSS validation and the Wave Accessibility validator, but a major issue with no-JS show/hide functionality is it throws warnings/errors in the HTML checker (block elements cannot be children of labels).
+
+***
+
+Thanks group 1! It has been great being able to follow your progress. You are an ambitious group only hindered by time (the semester has to end!) and the restricted functionality of our host server. --wph
